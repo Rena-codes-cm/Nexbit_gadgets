@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Slate USB-C DAC">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#19304E"/>
+      <stop offset="70%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <linearGradient id="alu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="45%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <ellipse cx="240" cy="272" rx="120" ry="12" fill="#020617" opacity="0.6"/>
+  <!-- Cable -->
+  <path d="M98 180 C128 180, 138 156, 168 156" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 180 H368" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <!-- USB-C plug -->
+  <rect x="66" y="168" width="38" height="24" rx="6" fill="url(#alu)" stroke="#64748B" stroke-opacity="0.5"/>
+  <rect x="54" y="174" width="14" height="12" rx="2" fill="#94A3B8"/>
+  <!-- Main DAC body -->
+  <rect x="164" y="132" width="152" height="96" rx="18" fill="url(#alu)" stroke="#64748B" stroke-opacity="0.5"/>
+  <!-- Glass viewing window -->
+  <rect x="184" y="150" width="90" height="60" rx="8" fill="url(#glass)" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <!-- Tiny chip traces -->
+  <rect x="202" y="166" width="28" height="28" rx="4" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.8"/>
+  <path d="M190 174 H202 M190 186 H202 M230 174 H256 M230 186 H256" stroke="#22D3EE" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="256" cy="174" r="2.5" fill="#22D3EE"/>
+  <circle cx="256" cy="186" r="2.5" fill="#3B82F6"/>
+  <!-- Volume wheel & buttons -->
+  <rect x="288" y="154" width="12" height="22" rx="4" fill="#0F172A" stroke="#64748B" stroke-opacity="0.5"/>
+  <rect x="288" y="184" width="12" height="22" rx="4" fill="#0F172A" stroke="#64748B" stroke-opacity="0.5"/>
+  <!-- 3.5mm jack -->
+  <rect x="364" y="171" width="32" height="18" rx="4" fill="url(#alu)" stroke="#64748B" stroke-opacity="0.5"/>
+  <rect x="396" y="176" width="18" height="8" rx="2" fill="#94A3B8"/>
+</svg>

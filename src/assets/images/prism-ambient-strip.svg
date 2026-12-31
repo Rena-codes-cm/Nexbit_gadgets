@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Prism Accent Bar">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#172A4A"/>
+      <stop offset="68%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stripL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="stripR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <ellipse cx="166" cy="176" rx="90" ry="120" fill="url(#glowL)"/>
+  <ellipse cx="314" cy="176" rx="90" ry="120" fill="url(#glowR)"/>
+  <ellipse cx="166" cy="296" rx="44" ry="9" fill="#020617" opacity="0.6"/>
+  <ellipse cx="314" cy="296" rx="44" ry="9" fill="#020617" opacity="0.6"/>
+  <!-- Left tower -->
+  <rect x="148" y="68" width="36" height="214" rx="18" fill="#1E293B" stroke="#64748B" stroke-opacity="0.5"/>
+  <rect x="160" y="84" width="12" height="182" rx="6" fill="url(#stripL)"/>
+  <rect x="134" y="280" width="64" height="14" rx="7" fill="#0F172A" stroke="#475569"/>
+  <!-- Right tower -->
+  <rect x="296" y="68" width="36" height="214" rx="18" fill="#1E293B" stroke="#64748B" stroke-opacity="0.5"/>
+  <rect x="308" y="84" width="12" height="182" rx="6" fill="url(#stripR)"/>
+  <rect x="282" y="280" width="64" height="14" rx="7" fill="#0F172A" stroke="#475569"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Nova Smart Ring">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#193052"/>
+      <stop offset="68%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="35%" stop-color="#475569"/>
+      <stop offset="70%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="ringInner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <ellipse cx="240" cy="272" rx="95" ry="13" fill="#020617" opacity="0.65"/>
+  <!-- Outer subtle glow -->
+  <ellipse cx="240" cy="180" rx="110" ry="96" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="24"/>
+  <!-- Back ring inner -->
+  <ellipse cx="240" cy="178" rx="88" ry="62" fill="none" stroke="url(#ringInner)" stroke-width="34"/>
+  <!-- Optical sensors inside -->
+  <circle cx="212" cy="134" r="4" fill="#22D3EE"/>
+  <circle cx="240" cy="128" r="4.5" fill="#3B82F6"/>
+  <circle cx="268" cy="134" r="4" fill="#22D3EE"/>
+  <!-- Outer ceramic shell -->
+  <ellipse cx="240" cy="184" rx="92" ry="64" fill="none" stroke="url(#ringOuter)" stroke-width="24"/>
+  <!-- Chamfered highlight -->
+  <path d="M168 156 A86 58 0 0 1 312 156" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M174 222 A82 54 0 0 0 306 222" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+</svg>

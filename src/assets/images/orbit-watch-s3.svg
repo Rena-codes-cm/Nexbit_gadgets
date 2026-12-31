@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Orbit Watch S3">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#173052"/>
+      <stop offset="68%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titanium" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="strap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="240" cy="180" r="115" fill="url(#glow)"/>
+  <ellipse cx="240" cy="312" rx="70" ry="11" fill="#020617" opacity="0.6"/>
+  <!-- Straps -->
+  <rect x="206" y="42" width="68" height="84" rx="14" fill="url(#strap)" stroke="#334155" stroke-opacity="0.6"/>
+  <rect x="206" y="234" width="68" height="84" rx="14" fill="url(#strap)" stroke="#334155" stroke-opacity="0.6"/>
+  <!-- Strap grooves -->
+  <line x1="218" y1="68" x2="262" y2="68" stroke="#0B1120" stroke-width="3"/>
+  <line x1="218" y1="84" x2="262" y2="84" stroke="#0B1120" stroke-width="3"/>
+  <line x1="218" y1="264" x2="262" y2="264" stroke="#0B1120" stroke-width="3"/>
+  <line x1="218" y1="280" x2="262" y2="280" stroke="#0B1120" stroke-width="3"/>
+  <!-- Crown & side button -->
+  <rect x="308" y="158" width="12" height="26" rx="4" fill="url(#titanium)"/>
+  <rect x="308" y="196" width="8" height="18" rx="3" fill="#3B82F6"/>
+  <!-- Bezel -->
+  <circle cx="240" cy="180" r="76" fill="url(#titanium)"/>
+  <circle cx="240" cy="180" r="67" fill="#060A14"/>
+  <!-- Dial ring -->
+  <circle cx="240" cy="180" r="56" stroke="#1E293B" stroke-width="6"/>
+  <path d="M240 124 A56 56 0 1 1 188 202" stroke="#22D3EE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M240 136 A44 44 0 0 1 282 192" stroke="#3B82F6" stroke-width="4" stroke-linecap="round"/>
+  <!-- Time -->
+  <text x="240" y="178" text-anchor="middle" fill="#EAF0FA" font-family="Space Grotesk, sans-serif" font-size="26" font-weight="600">09:41</text>
+  <text x="240" y="198" text-anchor="middle" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="11" font-weight="500">8,420 steps</text>
+</svg>

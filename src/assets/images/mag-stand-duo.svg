@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="MagStand Qi2 Station">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#173052"/>
+      <stop offset="68%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <linearGradient id="stand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <ellipse cx="240" cy="292" rx="120" ry="14" fill="#020617" opacity="0.65"/>
+  <!-- Base pad -->
+  <ellipse cx="240" cy="276" rx="94" ry="22" fill="url(#stand)" stroke="#64748B" stroke-opacity="0.5"/>
+  <ellipse cx="288" cy="274" rx="28" ry="8" fill="#0B1120" stroke="#22D3EE" stroke-width="1.2" opacity="0.8"/>
+  <!-- Vertical stem -->
+  <rect x="208" y="140" width="22" height="132" rx="11" transform="rotate(-10 219 206)" fill="url(#stand)" stroke="#64748B" stroke-opacity="0.4"/>
+  <!-- Magnetic charging puck -->
+  <g transform="translate(216 140) rotate(-12)">
+    <circle cx="0" cy="0" r="54" fill="url(#stand)" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="0" cy="0" r="40" fill="#0A101E"/>
+    <circle cx="0" cy="0" r="28" stroke="#22D3EE" stroke-width="3" stroke-dasharray="152 24" stroke-linecap="round"/>
+    <line x1="0" y1="28" x2="0" y2="39" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Wave Mini Soundbar">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#152B49"/>
+      <stop offset="68%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <ellipse cx="240" cy="242" rx="175" ry="20" fill="#22D3EE" opacity="0.1"/>
+  <ellipse cx="240" cy="252" rx="168" ry="11" fill="#020617" opacity="0.65"/>
+  <!-- Soundbar main housing -->
+  <rect x="64" y="148" width="352" height="84" rx="22" fill="url(#body)" stroke="#64748B" stroke-opacity="0.45"/>
+  <!-- Acoustic mesh area -->
+  <rect x="78" y="160" width="324" height="60" rx="14" fill="#0A101E"/>
+  <!-- Left & Right drivers -->
+  <circle cx="132" cy="190" r="22" fill="#131C30" stroke="#334155" stroke-width="2"/>
+  <circle cx="132" cy="190" r="10" fill="#090F1D" stroke="#22D3EE" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="348" cy="190" r="22" fill="#131C30" stroke="#334155" stroke-width="2"/>
+  <circle cx="348" cy="190" r="10" fill="#090F1D" stroke="#22D3EE" stroke-width="1.5" opacity="0.8"/>
+  <!-- Center waveguide & knob -->
+  <rect x="190" y="182" width="100" height="16" rx="8" fill="#0F172A" stroke="#334155"/>
+  <rect x="200" y="188" width="60" height="4" rx="2" fill="url(#bar)"/>
+  <circle cx="276" cy="190" r="4" fill="#64748B"/>
+  <!-- Feet -->
+  <rect x="108" y="232" width="36" height="8" rx="4" fill="#0B1120"/>
+  <rect x="336" y="232" width="36" height="8" rx="4" fill="#0B1120"/>
+  <!-- Top control line -->
+  <rect x="160" y="144" width="160" height="3" rx="1.5" fill="url(#bar)" opacity="0.65"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" role="img" aria-label="Beacon Matter Hub">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#173052"/>
+      <stop offset="70%" stop-color="#0B1323"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <!-- Wireless rings -->
+  <circle cx="240" cy="180" r="118" stroke="#3B82F6" stroke-width="1.5" opacity="0.22" stroke-dasharray="6 8"/>
+  <circle cx="240" cy="180" r="150" stroke="#22D3EE" stroke-width="1" opacity="0.14"/>
+  <!-- Satellite nodes -->
+  <circle cx="116" cy="126" r="6" fill="#22D3EE" opacity="0.7"/>
+  <circle cx="368" cy="134" r="5" fill="#3B82F6" opacity="0.7"/>
+  <circle cx="352" cy="242" r="5" fill="#22D3EE" opacity="0.5"/>
+  <line x1="122" y1="129" x2="190" y2="162" stroke="#22D3EE" stroke-width="1.2" opacity="0.35"/>
+  <line x1="363" y1="136" x2="292" y2="166" stroke="#3B82F6" stroke-width="1.2" opacity="0.35"/>
+  <line x1="347" y1="239" x2="292" y2="206" stroke="#22D3EE" stroke-width="1.2" opacity="0.3"/>
+  <ellipse cx="240" cy="252" rx="88" ry="18" fill="#020617" opacity="0.65"/>
+  <!-- Hub puck side -->
+  <path d="M160 176 L160 220 C160 236, 320 236, 320 220 L320 176 Z" fill="#0F172A" stroke="#475569" stroke-opacity="0.5"/>
+  <!-- Ambient rim light -->
+  <path d="M160 212 C160 228, 320 228, 320 212" stroke="#22D3EE" stroke-width="2.5" opacity="0.8"/>
+  <!-- Hub puck top -->
+  <ellipse cx="240" cy="176" rx="80" ry="30" fill="url(#top)" stroke="#64748B" stroke-opacity="0.6"/>
+  <ellipse cx="240" cy="176" rx="34" ry="13" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.7"/>
+  <circle cx="240" cy="176" r="5" fill="#22D3EE"/>
+</svg>
