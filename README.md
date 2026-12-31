@@ -52,6 +52,13 @@ This project uses `base: './'` in `vite.config.ts` and `HashRouter` for client-s
 
 1. Push this repository to GitHub with `main` as your default branch.
 2. In your repository on GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions** (do **not** choose *Deploy from a branch*, which serves the unbuilt `index.html` and causes a blank page).
 4. Every push to `main` automatically runs `.github/workflows/deploy.yml`, builds `dist/` with Node 22 LTS, and publishes to GitHub Pages.
 5. You can also trigger a deployment manually from the **Actions** tab via `workflow_dispatch`.
+
+### Troubleshooting a blank page on GitHub Pages
+
+- **Wrong Pages source**: Confirm **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. If it is set to *Deploy from a branch (`main` / root)*, the browser tries to load `/src/main.tsx` directly and renders a blank screen.
+- **Workflow did not run or failed**: Open the **Actions** tab in your repository and verify that **Deploy Nexbit to GitHub Pages** completed with a green checkmark.
+- **Cached old page**: Open the published link with a trailing slash (`https://<user>.github.io/<repo>/`) and do a hard refresh (`Ctrl+Shift+R` / `Cmd+Shift+R`).
+- **Missing `.nojekyll`**: This repo includes `public/.nojekyll`, which Vite copies into `dist/` so GitHub Pages serves the compiled bundle directly.
